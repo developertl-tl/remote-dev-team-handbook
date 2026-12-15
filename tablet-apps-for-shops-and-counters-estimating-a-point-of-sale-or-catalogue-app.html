@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tablet Apps for Shops and Counters: Estimating a Point-of-Sale or Catalogue App | Remote Dev Team Handbook</title>
+<meta name="description" content="Retail shops, restaurants, showrooms and service counters increasingly use tablets for billing, catalogues, order taking and customer sign-ups. A tablet ap"><link rel="canonical" href="https://developertl-tl.github.io/remote-dev-team-handbook/tablet-apps-for-shops-and-counters-estimating-a-point-of-sale-or-catalogue-app.html"><meta name="robots" content="index, follow"><style>body{font-family:Georgia,serif;max-width:760px;margin:0 auto;padding:24px;line-height:1.65;color:#222}h1{font-size:1.9em;line-height:1.25}h2{margin-top:1.6em}a{color:#0b5cad}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:6px 10px}.meta{color:#666;font-size:.9em}</style></head><body>
+<p class="meta"><a href="./">Remote Dev Team Handbook</a> · 15 December 2026</p>
+<h1>Tablet Apps for Shops and Counters: Estimating a Point-of-Sale or Catalogue App</h1>
+<p>Retail shops, restaurants, showrooms and service counters increasingly use tablets for billing, catalogues, order taking and customer sign-ups. A tablet app designed for a counter has different requirements from a consumer phone app: larger screens, shared use by staff, printers and payment devices, offline reliability and integration with stock systems. This note explains what affects the cost of building such an app.</p>
+<h2>Common use cases</h2>
+<ul>
+<li><strong>Point of sale:</strong> billing, discounts, payments and receipts.</li>
+<li><strong>Digital catalogue:</strong> showing products to customers in showrooms.</li>
+<li><strong>Order taking:</strong> waiters taking orders at tables.</li>
+<li><strong>Customer registration:</strong> loyalty sign-ups and feedback forms.</li>
+<li><strong>Service intake:</strong> recording customer requests at service counters.</li>
+</ul>
+<h2>Design for larger screens</h2>
+<p>Tablet layouts must use space effectively, with larger buttons for quick use. Designs need testing in landscape and portrait orientations.</p>
+<h2>Hardware integration</h2>
+<p>Counter apps often connect to:</p>
+<ul>
+<li>Receipt printers.</li>
+<li>Barcode scanners.</li>
+<li>Card payment terminals and UPI QR displays.</li>
+<li>Cash drawers.</li>
+<li>Kitchen display screens in restaurants.</li>
+</ul>
+<p>Each integration adds development and testing effort, and compatibility varies by hardware model.</p>
+<h2>Shared use and staff roles</h2>
+<p>Multiple staff use the same tablet. The app needs quick staff switching, role-based permissions and activity logs.</p>
+<h2>Offline reliability</h2>
+<p>Counters cannot stop billing when the internet drops. Offline capability with later sync is often essential.</p>
+<h2>Integration with back-office systems</h2>
+<p>Stock levels, prices and sales should sync with inventory and accounting systems. GST invoices must follow applicable rules.</p>
+<h2>A worked example</h2>
+<p>A chain of three bakeries wanted tablet billing with receipt printing, UPI QR display and daily sales reports synced to their accounting software. The first quote assumed any printer would work. After testing, the developer found the bakery's existing printers needed a specific driver approach, adding a few days of work. Planning hardware compatibility early avoided a last-minute delay at launch.</p>
+<h2>Ready-made versus custom</h2>
+<p>Many ready-made POS systems exist. Custom apps make sense when workflows are unique, integration needs are specific or branding matters. Compare total costs including subscriptions.</p>
+<h2>Estimating</h2>
+<p>List use cases, hardware, roles, offline needs and integrations. <a href="https://mgtechlabs.com/app-creation-cost/">MGTech Labs' app creation cost guide</a> explains how such factors influence overall estimates.</p>
+<h2>Frequently asked questions</h2>
+<p><strong>Android or iPad?</strong> Android tablets are often cheaper and more flexible with hardware; iPads offer consistency.</p>
+<p><strong>Can staff use their phones instead?</strong> For some tasks, yes, but tablets suit counters better.</p>
+<p><strong>How do updates reach tablets?</strong> Through app stores or managed device tools.</p>
+<h2>Training staff at the counter</h2>
+<p>Counter staff are busy and may have varied comfort with technology. Plan short training sessions, a laminated quick-reference card and a simple way to call for help. Design common actions such as billing, applying a discount or printing a duplicate receipt to take as few taps as possible. Watch staff use the app during a busy hour before finalising the design.</p>
+<h2>Hardware procurement</h2>
+<p>Decide early whether you will buy new tablets, printers and scanners or reuse existing equipment. Ask your developer for a list of tested hardware models, and buy one set for testing before ordering for every outlet. Consider tablet stands, protective cases and charging arrangements, because counters are rough environments.</p>
+<h2>Data and reporting</h2>
+<p>Owners usually want daily sales by outlet, top-selling items, payment mode split, discounts given and staff-wise sales. Define these reports before development, so the app records the right data from day one.</p>
+<h2>Common mistakes</h2>
+<ul>
+<li>Choosing hardware after development is complete.</li>
+<li>Ignoring offline billing until the first network outage.</li>
+<li>Allowing all staff to give unlimited discounts.</li>
+</ul>
+<h2>Summary</h2>
+<p>Counter tablet apps involve large-screen design, hardware integration, shared use, offline reliability and back-office sync. Plan hardware compatibility early, compare with ready-made options and estimate based on your specific workflows.</p>
+</body></html>
